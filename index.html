@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Coz its Wanjiru's Diva day why Not???</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero d-flex align-items-center justify-content-center text-center" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-pre reveal-up">~ she is finally ~</p>
+      <h1 class="hero-number reveal-up">18</h1>
+      <div class="crown-wrap reveal-up">👑</div>
+      <h2 class="hero-title reveal-up">Bon Aniverssaire<br/><em>Mignonne</em></h2>
+      <p class="hero-sub reveal-up">To aging like fine wine</p>
+      <a href="#message" class="btn-elegant reveal-up mt-4">Enter Her World</a>
+    </div>
+    <div class="scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- ====== MESSAGE ====== -->
+  <section class="message-section" id="message">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center scroll-reveal">
+          <span class="section-label">a note for her</span>
+          <h2 class="section-title">To the girl who<br/><em>lights up every room</em></h2>
+          <p class="message-body">
+            Dix-huit années de grâce, de rires et d'un charme irrésistible. Tu es arrivée dans ce monde
+            et tu as décidé, avec grâce, de le conquérir. Chaque pièce où tu entres devient une scène,
+            chaque instant partagé devient un souvenir précieux.
+          </p>
+          <p class="message-body">
+            Have it Bigggggg. <strong>Wanjiru</strong>.
+          </p>
+          <div class="divider-ornament">✦ ✦ ✦</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== PHOTO CAROUSEL ====== -->
+  <section class="carousel-section" id="photos">
+    <div class="container">
+      <div class="text-center scroll-reveal">
+        <span class="section-label">Captured</span>
+        <h2 class="section-title">Frames of a <em>Diva</em></h2>
+        <p class="carousel-subtitle">Makes me wanna cry</p>
+      </div>
+
+      <div class="photo-carousel-wrapper scroll-reveal">
+        <!-- Main Carousel -->
+        <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+
+          <!-- Indicators -->
+          <div class="carousel-indicators" id="carouselIndicators"></div>
+
+          <!-- Slides (built by JS with real images) -->
+          <div class="carousel-inner" id="carouselInner"></div>
+
+          <!-- Controls -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+
+        <!-- Thumbnail Strip -->
+        <div class="thumb-strip" id="thumbStrip"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== WISH ====== -->
+  <section class="wish-section" id="wish">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center scroll-reveal">
+          <div class="wish-card">
+            <div class="wish-bg-glow"></div>
+            <p class="wish-label">make a wish</p>
+            <div class="candle-wrap">
+              <div class="candle">
+                <div class="flame"><div class="flame-inner"></div></div>
+                <div class="candle-body">18</div>
+                <div class="candle-drip"></div>
+              </div>
+            </div>
+            <h3 class="wish-title">Blow out the candle,<br/><em>Queen</em></h3>
+            <button class="btn-elegant" id="blowBtn">🌬️ Blow!</button>
+            <p class="wish-result" id="wishResult"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="site-footer text-center">
+    <div class="footer-glow"></div>
+    <p class="footer-crown">👑</p>
+    <p class="footer-text">Made with love for a girl who deserves the whole world.</p>
+    <p class="footer-year">© 2026 — Forever 18</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
